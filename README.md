@@ -111,7 +111,7 @@ Java Developer • Data Science & ML Enthusiast • DSA Practitioner • Aspirin
 
 # 🎯 Current Goals
 
-- 🔥 Reach 1400+ LeetCode Rating
+- 🔥 Reach 1700+ LeetCode Rating
 - 🚀 Solve 500+ DSA Problems
 - 💻 Build 5+ Resume-Level Projects
 - 🌐 Complete MERN Stack
